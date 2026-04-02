@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap');
+
+.main-back {
+    background: #f8f9fa;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.heading h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.65rem;
+    position: relative;
+    display: inline-block;
+}
+
+.heading h1::after {
+    content: '';
+    position: absolute;
+    bottom: -0.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 3.75rem;
+    height: 0.125rem;
+    background-color: #3498db;
+}
+
+.heading p {
+    color: #666;
+    font-size: 0.9rem;
+    max-width: 37.5rem;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+.collection-container {
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0);
+    padding: 1.75rem 3rem;
+    border-radius: 1rem;
+}
+
+.collection-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.collection-header h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.collection-header p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.collection-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 1.5rem;
+    border: 0.15rem solid #0000003a;
+    overflow: hidden;
+    transition: transform 0.2s;
+    width: 27.5rem;
+}
+
+.collection-item:hover {
+    transform: scale(1.02);
+}
+
+.collection-item img {
+    width: 100%;
+    height: 13rem;
+    object-fit: cover;
+}
+
+.item-details {
+    padding: 1rem;
+}
+
+.item-details h3 {
+    font-size: 1.4rem;
+    color: #333;
+    margin: 0 0 10px;
+}
+
+.item-details p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 1rem;
+}
+
+.item-details .price {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.empty-collection {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+}
+
+.empty-collection i {
+    font-size: 3rem;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.action-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 10px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(0.9375rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-0.5rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

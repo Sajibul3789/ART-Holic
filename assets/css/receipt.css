@@ -1,0 +1,171 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.25;
+    background: #f4f6f9;
+    color: #2c3e50;
+}
+
+.container {
+    width: 45rem;
+    margin: 5rem auto 3rem auto;
+    padding: 2.75rem 2.5rem 3.5rem 2.5rem;
+    background: #fff;
+    border-radius: 1.5rem;
+    border: 0.1rem solid #00000030;
+    box-shadow: 0 0.15rem 1.5rem #0000002a;
+}
+
+.site-header {
+    text-align: center;
+    margin-bottom: 1.35rem;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2.1rem;
+    letter-spacing: 1px;
+    font-weight: 900;
+}
+
+.site-header a {
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.invoice-date,
+.order-details,
+.billed-to {
+    margin: 20px 0;
+    font-size: 0.9rem;
+    background: whitesmoke;
+    padding: 0.75rem 0.8rem;
+    border: 0.05rem solid #00000050;
+    border-left: 0.25rem solid #2c3e50;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.1rem 0.5rem #0000000d;
+}
+
+.table-wrapper {
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 0.05rem solid #00000050;
+    border-left: 0.25rem solid #2c3e50;
+    box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.05);
+    border: 0.05rem solid #00000050;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 1rem 0.8rem;
+    text-align: left;
+}
+
+th {
+    background: #2c3e50;
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+td.quantity {
+    text-align: center;
+}
+
+td.price,
+td.subtotal {
+    text-align: right;
+    font-weight: 500;
+}
+
+tr:nth-child(even) td {
+    background: whitesmoke;
+}
+
+tr:hover td {
+    background: whitesmoke;
+}
+
+.total-section {
+    text-align: right;
+    font-size: 0.9rem;
+    margin-top: 1.25rem;
+    padding: 0.75rem 0.8rem;
+    background-color: whitesmoke;
+    border-radius: 1rem;
+    border: 0.1rem solid #00000050;
+    border-left: 0.25rem solid #2c3e50;
+    box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.05);
+}
+
+.highlight-total {
+    font-size: 1rem;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.btn-group {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 5rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 0.25rem;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    background: #2c3e50;
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1b2b3a;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #receipt,
+    #receipt * {
+        visibility: visible;
+    }
+
+    #receipt {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+}
